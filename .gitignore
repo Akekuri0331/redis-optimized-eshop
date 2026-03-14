@@ -1,0 +1,10 @@
+# 后端忽略
+target/
+*.class
+.idea/
+*.iml
+
+# 前端忽略
+node_modules/
+dist/
+.env.local
